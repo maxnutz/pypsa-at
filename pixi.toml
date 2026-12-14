@@ -20,6 +20,10 @@ snakemake-executor-plugin-slurm = "0d"  # drop once the pandas 3 build is older 
 [tasks]
 
 reset = """bash -c '
+    # --- START: Block Maintained by Sensitivities ---
+    # Disabled: results are kept and curated manually.
+    echo "pixi run reset is disabled: results are curated manually."; exit 1
+    # --- END: Block Maintained by Sensitivities ---
     read -p "Do you really wanna continue? This will remove all contents of \
 logs, resources, benchmarks, results, and .snakemake directories except \
 .gitkeep files (config/config.yaml will not be deleted) (y/n): " ans && \
