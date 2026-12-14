@@ -429,5 +429,7 @@ rule clean:
         import shutil
 
         shutil.rmtree("resources")
-        shutil.rmtree("results")
+        # --- START: Block Maintained by Sensitivities ---
+        # results/ is kept: results are curated manually.
+        # --- END: Block Maintained by Sensitivities ---
         print("Data downloaded to data/ has not been cleaned.")
