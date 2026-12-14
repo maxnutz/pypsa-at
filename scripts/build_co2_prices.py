@@ -24,13 +24,13 @@ if __name__ == "__main__":
     configure_logging(snakemake)
     set_scenario_config(snakemake)
 
-    # --- START: Block Maintained by PyPSA-AT ---
+    # --- START: Block Maintained by Sensitivities ---
     # The Instrat API (unversioned) now returns `price` as the first column, so
     # `index_col=0` turned the prices into the index. Select the columns by name.
     df = pd.read_csv(snakemake.input["csv"], parse_dates=["date"], index_col="date")[
         "price"
     ]
-    # --- END: Block Maintained by PyPSA-AT ---
+    # --- END: Block Maintained by Sensitivities ---
 
     rolling_window = snakemake.params["rolling_window"]
 
