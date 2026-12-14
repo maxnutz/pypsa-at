@@ -316,8 +316,3 @@ To add or bump a dataset: add a row to `data/versions.csv` (both `primary` and
   orchestrator is invisible to `scripts/` until it is added to `__all__` there
 - Scripts under `scripts/pypsa-at/` live in a hyphenated directory (not a valid Python
   package name); `pytest.ini`'s `pythonpath` is what makes them importable in tests
-
-<!-- --- START: Block Maintained by Sensitivities --- -->
-<!-- rules of the sensitivities fork; they win for work in this repository -->
-@CLAUDE.sensitivities.md
-<!-- --- END: Block Maintained by Sensitivities --- -->
